@@ -28,6 +28,8 @@ jobs:
           git add apps/RetroMail.ipa icons/mail.png
           if ! git diff --cached --quiet; then
             git commit -m "Compilar RetroMail interno"
+            git fetch origin main
+            git rebase origin/main
             git push
           fi
       - uses: actions/upload-artifact@v4

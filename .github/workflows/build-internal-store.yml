@@ -28,6 +28,8 @@ jobs:
           git add apps/iPAStore.ipa icons/ipastore.png
           if ! git diff --cached --quiet; then
             git commit -m "Compilar iPA Store interno"
+            git fetch origin main
+            git rebase origin/main
             git push
           fi
       - uses: actions/upload-artifact@v4
