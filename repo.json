@@ -17,6 +17,19 @@
       "sha256": "07ffa6e67d6db631e0cd4b16d8acef5708f9a5b508ba91746029d424467894f6"
     },
     {
+      "name": "Cydia Retro6",
+      "bundleID": "dev.retro6.cydia",
+      "version": "1.0",
+      "minOS": "6.0",
+      "developer": "Retro6",
+      "license": "Apache-2.0",
+      "description": "Tienda con aspecto de Cydia, conectada al iPaStore de Retro6: mismas fuentes, mismas descargas. Aviso: no es Cydia real ni un jailbreak. No modifica el iOS 6 emulado; instala IPAs de 32 bits en la biblioteca de Retro6.",
+      "size": 5841,
+      "ipa": "https://jesusxal777-boop.github.io/retro6-repo/apps/CydiaRetro6.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/cydia.png",
+      "sha256": "53f1515f626dbb252eb0d6b585e46d74ec4d8dfa2997463dc99bd31b5ecb7fd7"
+    },
+    {
       "name": "BuzzBee",
       "bundleID": "dev.portquarry.buzzbee",
       "version": "1.0",
