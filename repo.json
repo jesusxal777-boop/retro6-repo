@@ -1,0 +1,72 @@
+{
+  "name": "Retro6 (incluido)",
+  "identifier": "dev.retro6.builtin",
+  "description": "Apps de código abierto para iOS 6 elegidas para funcionar sin cuentas ni servidores propios.",
+  "apps": [
+    {
+      "name": "BuzzBee",
+      "bundleID": "dev.portquarry.buzzbee",
+      "version": "1.0",
+      "minOS": "6.0",
+      "developer": "PortQuarry",
+      "license": "Apache-2.0",
+      "description": "El juego que incluye PortQuarry: toca la pantalla para que la abeja vuele entre los paneles de miel. Funciona sin conexión.",
+      "size": 23458,
+      "ipa": "https://jesusxal777-boop.github.io/retro6-repo/apps/BuzzBee.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/buzzbee.png",
+      "sha256": "ec3117f47662ddae63e708995b288e0f74078e001e382b85d30fa9fa384a6799"
+    },
+    {
+      "name": "HN Reader",
+      "bundleID": "com.savrum.hnreader",
+      "version": "1.0.0",
+      "minOS": "6.0",
+      "developer": "ios6-apps",
+      "license": "MIT",
+      "description": "Lector de Hacker News con comentarios, vista de lectura y artículos guardados. Lleva su propio TLS 1.2, así que abre la web aunque iOS 6 ya no confíe en los certificados actuales.",
+      "size": 481213,
+      "ipa": "https://github.com/ios6-apps/ios6-hnreader/releases/download/v1.0.0/HNReader-1.0.0.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/hnreader.png",
+      "sha256": "dd015ebceca5c2191cda34751c3edbfdc72fbe558c4a9826ba25efb3cca0c351"
+    },
+    {
+      "name": "Reddit Reader",
+      "bundleID": "com.savrum.redditreader",
+      "version": "1.0.0",
+      "minOS": "6.0",
+      "developer": "ios6-apps",
+      "license": "MIT",
+      "description": "Reddit sin cuenta, leyendo los feeds Atom públicos. Muestra fotos, GIF y vídeo de v.redd.it, y guarda posts para leerlos después.",
+      "size": 517632,
+      "ipa": "https://github.com/ios6-apps/ios6-redditreader/releases/download/v1.0.0/RedditReader-1.0.0.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/redditreader.png",
+      "sha256": "c2728618f91de85f0141179af5d2998e1664507f3c5c404471e83acf82bb5622"
+    },
+    {
+      "name": "Tumbler",
+      "bundleID": "com.savrum.tumbler",
+      "version": "1.0.0",
+      "minOS": "6.0",
+      "developer": "ios6-apps",
+      "license": "MIT",
+      "description": "Autenticador de dos factores TOTP y HOTP sin nube: los códigos se calculan en el teléfono. Puedes escanear el QR o escribir la clave a mano.",
+      "size": 442715,
+      "ipa": "https://github.com/ios6-apps/ios6-tumbler/releases/download/v1.0.0/Tumbler-1.0.0.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/tumbler.png",
+      "sha256": "c63ce897cfac5eb432643376a89a2fcd6da9e78630fa8ec7d86dfc0b014a5528"
+    },
+    {
+      "name": "9to5Mac",
+      "bundleID": "uwu.boykisserdev.-to5mac",
+      "version": "1.0",
+      "minOS": "6.0",
+      "developer": "boykisserdev",
+      "license": "GPL-3.0",
+      "description": "Lector de las noticias de 9to5Mac con estética de revista y quiosco. Solo necesita conexión para actualizar el feed.",
+      "size": 1758009,
+      "ipa": "https://github.com/boykisserdev/9to5mac-magazine/releases/download/1.0/9to5mac.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/9to5mac.png",
+      "sha256": "4eb8329a4a70cc21a595110217910c04e498acb2ff7293116ebaa3bab0d5bba6"
+    }
+  ]
+}
