@@ -1,0 +1,36 @@
+name: Build RetroMail Internal
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'mail-store/**'
+      - '.github/workflows/build-mail.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build IPA
+        run: |
+          chmod +x mail-store/build.sh
+          bash mail-store/build.sh apps/RetroMail.ipa
+          unzip -l apps/RetroMail.ipa
+      - name: Publish IPA and icon
+        run: |
+          cp mail-store/Icon@2x.png icons/mail.png
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/RetroMail.ipa icons/mail.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Compilar RetroMail interno"
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: retro-mail-internal
+          path: apps/RetroMail.ipa
