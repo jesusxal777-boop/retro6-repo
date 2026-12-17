@@ -1,0 +1,32 @@
+name: Build iPA Store Internal
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'internal-store/**'
+      - '.github/workflows/build-internal-store.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-13
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build IPA
+        run: |
+          chmod +x internal-store/build.sh
+          bash internal-store/build.sh apps/iPAStore.ipa
+          unzip -l apps/iPAStore.ipa
+      - name: Publish IPA and icon
+        run: |
+          cp internal-store/Icon@2x.png icons/ipastore.png
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/iPAStore.ipa icons/ipastore.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Compilar iPA Store interno"
+            git push
+          fi

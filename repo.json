@@ -4,6 +4,18 @@
   "description": "Apps de código abierto para iOS 6 elegidas para funcionar sin cuentas ni servidores propios.",
   "apps": [
     {
+      "name": "iPA Store Internal",
+      "bundleID": "dev.retro6.internalstore",
+      "version": "1.0",
+      "minOS": "6.0",
+      "developer": "Retro6",
+      "license": "Apache-2.0",
+      "description": "Instalador interno de Retro6: muestra los repositorios y apps del iPaStore de Retro6 y los descarga e instala desde la propia pantalla de iOS 6.",
+      "size": 0,
+      "ipa": "https://jesusxal777-boop.github.io/retro6-repo/apps/iPAStore.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/ipastore.png"
+    },
+    {
       "name": "BuzzBee",
       "bundleID": "dev.portquarry.buzzbee",
       "version": "1.0",
