@@ -11,9 +11,10 @@
       "developer": "Retro6",
       "license": "Apache-2.0",
       "description": "Instalador interno de Retro6: muestra los repositorios y apps del iPaStore de Retro6 y los descarga e instala desde la propia pantalla de iOS 6.",
-      "size": 0,
+      "size": 5831,
       "ipa": "https://jesusxal777-boop.github.io/retro6-repo/apps/iPAStore.ipa",
-      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/ipastore.png"
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/ipastore.png",
+      "sha256": "07ffa6e67d6db631e0cd4b16d8acef5708f9a5b508ba91746029d424467894f6"
     },
     {
       "name": "BuzzBee",
