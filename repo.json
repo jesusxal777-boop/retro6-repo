@@ -93,6 +93,32 @@
       "ipa": "https://github.com/boykisserdev/9to5mac-magazine/releases/download/1.0/9to5mac.ipa",
       "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/9to5mac.png",
       "sha256": "4eb8329a4a70cc21a595110217910c04e498acb2ff7293116ebaa3bab0d5bba6"
+    },
+    {
+      "name": "RetroBrowser",
+      "bundleID": "dev.retro6.browser",
+      "version": "1.0",
+      "minOS": "6.0",
+      "developer": "Retro6",
+      "license": "MIT",
+      "description": "Navegador rápido para iOS 6. Carga las páginas con la red moderna de Retro6 (TLS del teléfono) y las muestra en la pantalla del invitado para que funcionen mejor en WebKit viejo.",
+      "size": 6835,
+      "ipa": "https://jesusxal777-boop.github.io/retro6-repo/apps/RetroBrowser.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/browser.png",
+      "sha256": "aaa0c83c5a91d60a81a384a90bd94135740819de0909107574936876afa45cab"
+    },
+    {
+      "name": "RetroMail",
+      "bundleID": "dev.retro6.mail",
+      "version": "1.0",
+      "minOS": "6.0",
+      "developer": "Retro6",
+      "license": "MIT",
+      "description": "Cliente de correo IMAP básico (solo lectura). Se conecta desde Retro6 con TLS moderno; la contraseña queda solo en memoria mientras la app está abierta. Gmail/Outlook suelen pedir contraseña de aplicación.",
+      "size": 5646,
+      "ipa": "https://jesusxal777-boop.github.io/retro6-repo/apps/RetroMail.ipa",
+      "icon": "https://jesusxal777-boop.github.io/retro6-repo/icons/mail.png",
+      "sha256": "9972466aef86bce713bb5f19b6592420191eeb99775215d99ab4fd5765c74a6d"
     }
   ]
 }
