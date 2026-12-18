@@ -29,8 +29,12 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Compilar RetroBrowser interno"
             git fetch origin main
-            git pull --rebase origin main
-            git pull --rebase origin main || true
+            git add -A && git stash || true
+          git pull --rebase origin main
+          git stash pop || true
+            git add -A && git stash || true
+          git pull --rebase origin main
+          git stash pop || true || true
           git push
           fi
       - uses: actions/upload-artifact@v4
